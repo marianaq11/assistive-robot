@@ -1,2 +1,4 @@
 items.db*
 __pycache__/
+demo_items.db*
+*.sqlite3*
